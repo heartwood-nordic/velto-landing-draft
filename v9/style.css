@@ -102,3 +102,4 @@ footer .flogo{height:40px;width:auto;margin-bottom:14px;display:block}
 .deliver h3{color:#fff;font-size:20px} .deliver p{color:#BDB6AA;font-size:15.5px}
 .deliver .btn.o{color:#fff;border-color:#555}
 @media (max-width:900px){.parts,.gets,.deliver .dcols{grid-template-columns:1fr!important}.flow{padding:16px}}
+.gets .ic{display:flex;align-items:center;justify-content:center;width:60px;height:60px;border-radius:14px;background:#F6EDE6;margin-bottom:16px}
