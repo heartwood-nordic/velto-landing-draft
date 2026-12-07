@@ -136,7 +136,7 @@ plans = ''.join([
     plan('Plot check', 'See what your plot allows', 'Free', 'one address, with an account',
          ['Plot insight from the address', 'Local plan, area and demand', 'Surroundings and transport'], CTA, signup),
     plan('Pro', 'For the developer, advisor, architect or engineer', 'DKK 995', 'per user a month, or DKK 9,950 a year',
-         ['Unlimited projects', 'Configurator: CLT, hybrid, concrete', 'The Velto agent, 300 credits a month', 'Invite collaborators'], 'Buy Pro', signup, True, 'Most popular'),
+         ['Unlimited projects', 'Configurator: CLT, hybrid, concrete', 'The Velto agent, 300 credits a month', 'Invite collaborators'], 'Buy Pro', signup, True),
     plan('Business', 'For teams and firms', 'DKK 1,995', 'per user a month',
          ['Everything in Pro', 'Shared company workspace', 'Company build-ups and private price lists', 'Shared credit pool, admin', 'Baseline reports included'], 'Buy Business', signup),
     plan('Enterprise', 'For large advisors and developers', 'Talk to us', 'firm-wide agreement',
