@@ -5,7 +5,15 @@ HERE = pathlib.Path(__file__).parent
 SRC = HERE.parent / 'v9-green'
 loops = (HERE.parent / 'flow-concepts' / 'b' / 'index.html').read_text()
 svgs = re.findall(r'<svg viewBox="0 0 1140 600".*?</svg>', loops, re.S)
-LOOP = svgs[1].replace('../../v9/img/brand/', 'img/brand/')  # D2: the client advisor as its own node
+LOOP = svgs[0].replace('../../v9/img/brand/', 'img/brand/')  # D1 base: developer, architect, engineer
+# three partners: the client advisor sits with the developer, not as its own node or band
+LOOP = re.sub(r'<rect x="319" y="320" width="502" height="170"[^>]*/><text[^>]*>Client advisor</text>', '', LOOP)
+LOOP = LOOP.replace('<text x="570.0" y="34.0" font-size="15.5" font-weight="500" text-anchor="middle">Developer</text>',
+    '<text x="570.0" y="24.0" font-size="15.5" font-weight="500" text-anchor="middle">Developer</text>'
+    '<text x="570.0" y="44.0" font-size="12.5" fill="#8F8F8F" text-anchor="middle">Own team and/or client advisor</text>')
+LOOP = re.sub(r'aria-label="[^"]*"', 'aria-label="Velto in the middle, plugged into the developer (own team and/or client advisor), the architect and the engineer, who pass the project round a loop"', LOOP, count=1)
+LOOP = LOOP.replace('viewBox="0 0 1140 600"', 'viewBox="0 0 1140 470"', 1)
+assert 'Client advisor</text>' not in LOOP and 'Own team and/or client advisor' in LOOP
 
 DRAFT = '<div class="draft">Draft v10 · 7 December 2026 · business model of 2 December, the loop graphic, a pricing page · not the live page</div>'
 NAV = ('<div class="right"><a href="index.html#how">How it works</a><a href="index.html#build">Velto Build</a>'
