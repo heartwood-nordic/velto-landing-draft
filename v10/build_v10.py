@@ -12,7 +12,7 @@ LOOP = LOOP.replace('<text x="570.0" y="34.0" font-size="15.5" font-weight="500"
     '<text x="570.0" y="24.0" font-size="15.5" font-weight="500" text-anchor="middle">Developer</text>'
     '<text x="570.0" y="44.0" font-size="12.5" fill="#8F8F8F" text-anchor="middle">Own team and/or client advisor</text>')
 LOOP = re.sub(r'aria-label="[^"]*"', 'aria-label="Velto in the middle, plugged into the developer (own team and/or client advisor), the architect and the engineer, who pass the project round a loop"', LOOP, count=1)
-LOOP = LOOP.replace('viewBox="0 0 1140 600"', 'viewBox="0 0 1140 470"', 1)
+LOOP = LOOP.replace('viewBox="0 0 1140 600"', 'viewBox="0 0 1140 505"', 1)
 # architect first in the clockwise flow: developer -> architect (bottom right) -> engineer (bottom left)
 LOOP = LOOP.replace('text-anchor="end">Architect</text>', 'text-anchor="end">@@ENG@@</text>').replace('text-anchor="start">Engineer</text>', 'text-anchor="start">Architect</text>').replace('@@ENG@@', 'Engineer')
 LOOP = LOOP.replace('text-anchor="end">Revit · Archicad</text>', 'text-anchor="end">@@YT@@</text>').replace('text-anchor="start">Your tools</text>', 'text-anchor="start">Revit · Archicad</text>').replace('@@YT@@', 'Your tools')
